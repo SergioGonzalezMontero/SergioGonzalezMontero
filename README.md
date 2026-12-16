@@ -18,7 +18,7 @@ Desarrollador backend (Software & AI Developer) en Madrid. Ahora mismo en **T-Sy
 
 - 🎓 CFGS DAM (8,5) y Grado en Ingeniería Informática en la VIU (en curso)
 - 🗣️ Español nativo · Inglés B2
-- 🔎 Buscando mi próximo reto como desarrollador backend en Madrid
+- 🔎 Buscando mi próximo reto como desarrollador backend o desarrollador de IA
 
 ## 🧰 Stack
 
