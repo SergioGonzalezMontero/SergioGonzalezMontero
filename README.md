@@ -8,6 +8,14 @@
 <img src="https://img.shields.io/badge/Madrid-disponible-F43F5E?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Madrid" />
 </p>
 
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/IA%20generativa-Gemini%20%C2%B7%20Ollama-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="IA generativa" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
 </div>
 
 ---
@@ -18,15 +26,19 @@ Desarrollador backend (Software & AI Developer) en Madrid. Ahora mismo en **T-Sy
 
 - 🎓 CFGS DAM (8,5) y Grado en Ingeniería Informática en la VIU (en curso)
 - 🗣️ Español nativo · Inglés B2
-- 🔎 Buscando mi próximo reto como desarrollador backend o desarrollador de IA
+- 🔎 Buscando mi próximo reto como desarrollador backend en Madrid
+
+## 🎯 En qué me muevo
+
+| 🐍 Python | ☕ Java | 🤖 IA |
+|---|---|---|
+| Agentes y automatización, APIs, scripting | APIs REST con Spring Boot, seguridad y roles | Agentes con LLM, Gemini API, modelos locales con Ollama, flujos en n8n |
 
 ## 🧰 Stack
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,spring,flask,mysql,sqlserver,docker,linux,git,github,bash,js,html,css,cs,unity&perline=8" alt="Tecnologías" />
+<img src="https://skillicons.dev/icons?i=python,java,spring,flask,mysql,sqlserver,docker,linux,git,github,bash,js&perline=6" alt="Tecnologías" />
 </p>
-
-**IA:** Gemini API · Ollama · agentes · n8n
 
 ## 🚀 Proyectos destacados
 
@@ -35,15 +47,9 @@ Desarrollador backend (Software & AI Developer) en Madrid. Ahora mismo en **T-Sy
 | 📬 **[agente-correo-ia](https://github.com/SergioGonzalezMontero/agente-correo-ia)** | Agente que revisa Gmail cada hora, decide con **Gemini** qué es importante, aprende de mis correcciones, apunta entregas en Google Calendar y se controla por **Telegram**. Corre 24/7 en Docker. | `Python` `Gemini` `Docker` `Gmail API` `Pydantic` |
 | ✈️ **[SpringBootAerolineaPracticaV2](https://github.com/SergioGonzalezMontero/SpringBootAerolineaPracticaV2)** | API REST de una aerolínea (vuelos, pasajeros y usuarios) con roles y autenticación, más un cliente Java de consola. | `Java` `Spring Boot` `REST` `Security` |
 | ✅ **[APPWEBGesionDeTareas](https://github.com/SergioGonzalezMontero/APPWEBGesionDeTareas)** | Aplicación web de gestión de tareas con formulario y datos guardados en SQL. | `JavaScript` `SQL` |
-| 🎮 **[Origin-fantasy-I](https://github.com/SergioGonzalezMontero/Origin-fantasy-I)** | Mi juego 2D RPG hecho en Unity. | `C#` `Unity` |
 | 📄 **[curriculum-web](https://github.com/SergioGonzalezMontero/curriculum-web)** | Mi currículum como web y PDF. | `HTML` `CSS` |
 
-## 📊 En números
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SergioGonzalezMontero&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estadísticas" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SergioGonzalezMontero&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Lenguajes más usados" />
-</p>
+## 🔥 Constancia
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=SergioGonzalezMontero&theme=tokyonight&hide_border=true&background=0D1117" alt="Racha de contribuciones" />
