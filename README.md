@@ -1,5 +1,8 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/SergioGonzalezMontero/curriculum-web/main/foto.jpeg" width="150" height="150" alt="Sergio González Montero" style="object-fit:cover" />
+
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&lines=Hola%2C+soy+Sergio+Gonz%C3%A1lez+%F0%9F%91%8B;Backend+%C2%B7+Python+%C2%B7+Java+%C2%B7+SQL;Agentes+de+IA+que+hacen+trabajo+real;Docker+%C2%B7+Linux+%C2%B7+Automatizaci%C3%B3n" alt="Sergio González Montero" />
 
 <p>
