@@ -49,7 +49,7 @@ Desarrollador backend (Software & AI Developer) en Madrid. Ahora mismo en **T-Sy
 |---|---|---|
 | 📬 **[agente-correo-ia](https://github.com/SergioGonzalezMontero/agente-correo-ia)** | Agente que revisa Gmail cada hora, decide con **Gemini** qué es importante, aprende de mis correcciones, apunta entregas en Google Calendar y se controla por **Telegram**. Corre 24/7 en Docker. | `Python` `Gemini` `Docker` `Gmail API` `Pydantic` |
 | ✈️ **[SpringBootAerolineaPracticaV2](https://github.com/SergioGonzalezMontero/SpringBootAerolineaPracticaV2)** | API REST de una aerolínea (vuelos, pasajeros y usuarios) con roles y autenticación, más un cliente Java de consola. | `Java` `Spring Boot` `REST` `Security` |
-| ✅ **[APPWEBGesionDeTareas](https://github.com/SergioGonzalezMontero/APPWEBGesionDeTareas)** | Aplicación web de gestión de tareas con formulario y datos guardados en SQL. | `JavaScript` `SQL` |
+| ✅ **[APPWEBGesionDeTareas](https://github.com/SergioGonzalezMontero/APPWEBGesionDeTareas)** | Aplicación web interna para registrar gestiones, con servidor en Flask y guardado en Excel y SQL Server. | `Python` `Flask` `SQL Server` `JavaScript` |
 | 📄 **[curriculum-web](https://github.com/SergioGonzalezMontero/curriculum-web)** | Mi currículum como web y PDF. | `HTML` `CSS` |
 
 ## 🔥 Constancia
